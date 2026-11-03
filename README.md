@@ -4,7 +4,7 @@
 
 Un petit village japonais au crépuscule où chaque lieu entraîne une partie du programme N5 : syllabaires, kanji, vocabulaire et grammaire. Tout tient dans **un seul fichier HTML** (moteur 3D, données et polices japonaises compris). Il fonctionne sans connexion, sans installation et sans compte.
 
-> ▶️ **Jouer** : télécharger [`dist/kotoba-dojo.html`](dist/kotoba-dojo.html) et l'ouvrir dans un navigateur, sur ordinateur ou sur mobile.
+> ▶️ **Jouer** : télécharger [`kotoba-dojo.html`](kotoba-dojo.html) et l'ouvrir dans un navigateur, sur ordinateur ou sur mobile.
 
 ---
 
